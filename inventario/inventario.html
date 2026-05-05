@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduStock Pro - Administración</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-menu">
+        <div class="nav-logo">EduStock <span>Pro</span></div>
+        <div class="nav-links">
+            <a href="inventario.html" class="active">Inventario Central</a>
+            <a href="ventas.html">Punto de Venta</a>
+        </div>
+    </nav>
+    
+
+    <div class="container">
+        <section id="admin-section">
+            <h1>Gestión de Suministros Escolares</h1>
+            <p class="subtitle">Cargue una foto del producto desde su dispositivo.</p>
+            
+            <form id="inventory-form" class="business-form">
+                <input type="text" id="name" placeholder="Nombre del Artículo" required>
+                
+                <!-- CAMBIO: Entrada de archivo local -->
+                <div class="file-upload">
+                    <label for="image-file">Imagen del producto:</label>
+                    <input type="file" id="image-file" accept="image/*">
+                </div>
+                
+                <div class="form-row">
+                    <input type="text" id="quantity" placeholder="Stock Inicial" inputmode="numeric" required>
+                    <input type="text" id="price" placeholder="Precio Mayorista" inputmode="numeric" required>
+                </div>
+                <button type="submit" id="submit-btn">📦 Registrar en Catálogo</button>
+            </form>
+
+            <table id="inventory-table">
+                <thead>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Artículo</th>
+                        <th>Existencias</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

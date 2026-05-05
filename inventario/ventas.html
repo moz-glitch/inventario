@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduStock Pro - Punto de Venta</title>
+    <!-- Enlace al mismo CSS para mantener la consistencia visual -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVEGACIÓN CORPORATIVA -->
+    <nav class="main-menu">
+        <div class="nav-logo">EduStock <span>Pro</span></div>
+        <div class="nav-links">
+            <a href="inventario.html">Inventario Central</a>
+            <a href="ventas.html" class="active">Punto de Venta</a>
+        </div>
+    </nav>
+
+    <!-- BANNER DE IDENTIDAD VISUAL -->
+    <header class="hero-banner">
+        <div class="hero-content">
+            <h1>Catálogo de Suministros Escolares</h1>
+            <p>Gestione el despacho de útiles, papelería y textos técnicos de forma eficiente.</p>
+            <div class="hero-badges">
+                <span>⭐ Calidad Premium</span>
+                <span>🚚 Entrega Inmediata</span>
+                <span>📊 Stock Actualizado</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Encabezado de la sección de productos -->
+        <header class="view-header">
+            <h2 class="section-title">Artículos Disponibles</h2>
+            <p>Seleccione un producto para ver detalles o registrar una salida de inventario.</p>
+        </header>
+        
+        <!-- Contenedor donde JS inyectará las tarjetas -->
+        <div id="products-grid" class="products-grid">
+            <!-- Las tarjetas se generan aquí automáticamente desde script.js -->
+        </div>
+    </div>
+
+    <!-- MODAL DE PROCESAMIENTO DE VENTA (DESPACHO) -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            
+            <div class="modal-header">
+                <!-- Imagen dinámica del producto en el modal -->
+                <img id="modal-img" src="" alt="Vista previa del producto" class="modal-preview-img">
+                <div class="modal-title-area">
+                    <span class="category-tag">Suministro Escolar</span>
+                    <h2 id="modal-name">Nombre del Producto</h2>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <div class="info-grid">
+                    <div class="info-item">
+                        <small>PRECIO UNITARIO</small>
+                        <p>$<span id="modal-price">0.00</span></p>
+                    </div>
+                    <div class="info-item">
+                        <small>STOCK DISPONIBLE</small>
+                        <p><span id="modal-stock">0</span> unds</p>
+                    </div>
+                </div>
+                
+                <hr class="modal-divider">
+                
+                <div class="sale-action">
+                    <label for="sales-quantity">Cantidad a despachar:</label>
+                    <div class="input-group">
+                        <input type="text" id="sales-quantity" placeholder="Ej. 5" inputmode="numeric">
+                        <button id="sell-btn">🛒 Confirmar Venta</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script único para manejar la lógica compartida -->
+    <script src="script.js"></script>
+</body>
+</html>
